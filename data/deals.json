@@ -1,0 +1,16 @@
+[
+  { "id": "laser-hair-40", "img": "/images/promo-laser-hair.png", "title": "Full Body Laser Hair Removal", "price": "40% OFF", "note": "Limited time offer — advanced laser technology, safe for all skin types." },
+  { "id": "hydrafacial-mehendi", "img": "/images/promo-hydrafacial-mehendi.png", "title": "HydraFacial + 2 Sides Mehendi", "price": "PKR 5,500", "note": "Deep cleansing, instant glow, plus mehendi on both hands." },
+  { "id": "prp-6-sessions", "img": "/images/promo-prp.png", "title": "Advanced PRP Skin Rejuvenation", "price": "Rs. 25,000", "note": "Book 6 PRP sessions with advance payment for naturally glowing, firm skin." },
+  { "id": "mothers-day", "img": "/images/promo-mothers-day.png", "title": "Mother's Day Special Package", "price": "Rs. 5,000", "note": "3 premium treatments: HydraFacial, Chemical Peel & LED Light Therapy." },
+  { "id": "summer-facial", "img": "/images/promo-hydrate-summer.png", "title": "Clinical Facial — Summer Hydration", "price": "Ask for pricing", "note": "Deeply hydrates, brightens dull skin, relaxes & rejuvenates for summer." },
+  { "id": "eid-mesotherapy", "img": "/images/promo-eid-mesotherapy.png", "title": "Eid Special: Mesotherapy + BB Glow + Full Face Laser", "price": "PKR 10,000", "note": "Full face & hands mesotherapy, BB Glow facial, and full face laser — celebrate Eid glow." },
+  { "id": "eid-glass-skin", "img": "/images/promo-eid-glass-skin.png", "title": "Korean Glass Skin Facial with Face Laser", "price": "PKR 8,000", "note": "Get that dewy Korean glass-skin glow, paired with face laser hair removal." },
+  { "id": "labour-day-hydrafacial", "img": "/images/promo-labour-day-hydrafacial.png", "title": "14-Step HydraFacial", "price": "PKR 4,500", "note": "Clinical-grade 14-step HydraFacial for deep cleansing and instant glow." },
+  { "id": "laser-body-plans", "img": "/images/promo-laser-body-plans.png", "title": "Exclusive Laser & Body Plans", "price": "From Rs. 30,000", "note": "Unlimited body laser plan (Rs. 100,000, lifetime sessions), full legs & underarms (Rs. 35,000, 10+2 sessions), or facial laser package (Rs. 30,000, 10+2 sessions)." },
+  { "id": "laser-newyear", "img": "/images/promo-laser-newyear.png", "title": "New Year Laser Hair Removal Deals", "price": "50% OFF", "note": "Per-session pricing on arms, legs, underarms, full face & full body laser hair removal." },
+  { "id": "botox-20off", "img": "/images/promo-botox-20off.png", "title": "Botox — Glow & Refresh", "price": "20% OFF", "note": "Safe, professional Botox treatment to smooth fine lines and refresh your look." },
+  { "id": "bridal-package", "img": "/images/promo-bridal-package.png", "title": "Bridal Package", "price": "PKR 9,999", "note": "Face laser hair removal, HydraFacial Ultra, and Glass Skin Mesotherapy (Salmon DNA) for your big day." },
+  { "id": "exosome-hair", "img": "/images/promo-exosome-hair.png", "title": "Exosome Hair Treatment", "price": "Ask for pricing", "note": "Advanced exosome therapy to reduce hair fall, strengthen follicles, and boost regrowth." },
+  { "id": "pdrn-treatment", "img": "/images/promo-pdrn.png", "title": "PDRN Treatment", "price": "Ask for pricing", "note": "Stimulates cellular repair & collagen regeneration for skin health, elasticity, and radiance." }
+]
